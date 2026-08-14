@@ -1,0 +1,8 @@
+assessment.md
+Complete Codex Prompt — Senior Full Stack Developer Assessment.md
+pnpm-lock.yaml
+**/dist/**
+**/node_modules/**
+**/*.tsbuildinfo
+playwright-report/
+test-results/
